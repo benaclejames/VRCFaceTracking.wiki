@@ -1,9 +1,5 @@
-# 👀 Welcome to the VRCEyeTracking wiki!
-If you're struggling with avatar setup, hopefully this wiki helps!
-
-> ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the work on these docs!***
-
 # Example Avatar Setup
+> ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the work on these docs!***
 
 ## Parameters
 
