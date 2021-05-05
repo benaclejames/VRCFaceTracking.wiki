@@ -1,4 +1,4 @@
-# Lip Tracking Setup
+# Eye Tracking Setup
 > ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the work on these docs!***
 
 ## Parameters
