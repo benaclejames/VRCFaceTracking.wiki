@@ -1,9 +1,9 @@
-# Example Avatar Setup
+# Lip Tracking Setup
 > ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the work on these docs!***
 
 ## Parameters
 
-Add the parameters to your VRCExpressionParameters object as described in [README.md](https://github.com/benaclejames/VRCEyeTracking/blob/master/README.md)
+Add the parameters to your VRCExpressionParameters object as described in [README.md](https://github.com/benaclejames/VRCFaceTracking/blob/master/README.md)
 
 In your FX Object, add those same parameters to the `Parameters` tab
 
