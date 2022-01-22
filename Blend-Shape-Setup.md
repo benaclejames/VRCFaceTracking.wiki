@@ -1,8 +1,8 @@
-# Blend Shapes
+# Intro
 
 VRCFacetracking is be used with SRaniple v2 blendShapes.
 
-## SRaniple v2 Lip Shapes
+# SRaniple v2 Lip Shapes
 
 Information straight from Vive SRaniple SDK 'Getting Started with SRanipal in Unity Lip-v1.3.3.0'
 
