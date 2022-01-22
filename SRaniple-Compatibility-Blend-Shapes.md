@@ -1,4 +1,4 @@
-# SRaniple Compatible Avatar
+# Blend Shapes
 
 VRCFacetracking is be used with SRaniple v2 blendShapes.
 
