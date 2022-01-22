@@ -1,6 +1,6 @@
 # Intro
 
-VRCFacetracking is be used with SRaniple v2 blendShapes. Following the shape key nameing as follows by Vive SRaniple documentation. Following the shape key naming convention will allow better compatibility between avatar animations.
+VRCFacetracking is be used with SRaniple v2 blendShapes. Following the shape key nameing as follows by Vive SRaniple documentation. Shape key naming convention will allow better compatibility between avatar animations.
 
 # SRaniple v2 Lip Shapes
 
