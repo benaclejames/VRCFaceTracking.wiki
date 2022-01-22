@@ -12,7 +12,7 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 
 | Jaw_Right  |                           Description                              |
 |:-----------|--------------------------------------------------------------------|
-|  `Image_006`  |This blendShape moves the jaw further rightward with a higher value.|
+|  [![](https://imgur.com/mt3fwA4)]  |This blendShape moves the jaw further rightward with a higher value.|
 
 | Jaw_Right  |                           Description                              |
 |:-----------|--------------------------------------------------------------------|
