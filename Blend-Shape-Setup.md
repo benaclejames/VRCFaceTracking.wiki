@@ -1,6 +1,6 @@
 # Intro
 
-VRCFacetracking is be used with SRaniple v2 blendShapes.
+VRCFacetracking is be used with SRaniple v2 blendShapes. Following the shape key nameing as follows by Vive SRaniple documentation. Following the shape key naming convention will allow better compatibility between avatar animations.
 
 # SRaniple v2 Lip Shapes
 
@@ -48,11 +48,11 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 
 | *Mouth_Upper_Overturn                |                           Description                                    |
 |:------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/h9qQfoc.jpg)  |This blendShape pout your upper lip. <br/> Must be used with UpperRight_Up and UpperLeft_Up to complete Upper O mouth. ![](https://imgur.com/AKGSSxZ)         |
+| ![](https://imgur.com/h9qQfoc.jpg)  |This blendShape pout your upper lip. <br/> Must be used with UpperRight_Up and UpperLeft_Up to complete Upper O mouth. <br/> ![](https://imgur.com/AKGSSxZ.jpg)  |
 
 | *Mouth_Lower_Overturn                |                           Description                                    |
 |:------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/MktUfc7.jpg)  |This blendShape pout your lower lip. <br/> Must be used with LowerRight_Down and UpperLeft_Up to complete Lower O mouth. ![](https://imgur.com/Fmm17Gm)         |
+| ![](https://imgur.com/MktUfc7.jpg)  |This blendShape pout your lower lip. <br/> Must be used with LowerRight_Down and UpperLeft_Up to complete Lower O mouth. <br/> ![](https://imgur.com/Fmm17Gm.jpg)  |
 
 | Mouth_Pout                           |                           Description                                    |
 |:-------------------------------------|--------------------------------------------------------------------------|
@@ -60,7 +60,7 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 
 | *Mouth_O_Shape                       |                           Description                                    |
 |:-------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/k8PPatI.jpg)   |The entire O-shaped mouth is formed by the combination of 6 blendshapes:<br/> **Mouth_Upper_Overturn, Mouth_Lower_Overturn, Mouth_UpperLeft_Up, Mouth_UpperRight_Up, Mouth_LowerLeft_Down, & Mouth_LowerRight_Down**<br/>|
+| ![](https://imgur.com/k8PPatI.jpg)   |This is not blendShape but a combination. The entire O-shaped mouth is formed by the combination of 6 blendshapes:<br/> **Mouth_Upper_Overturn, Mouth_Lower_Overturn, Mouth_UpperLeft_Up, Mouth_UpperRight_Up, Mouth_LowerLeft_Down, & Mouth_LowerRight_Down**<br/>|
 
 | Mouth_Smile_Right                   |                           Description                                          |
 |:------------------------------------|--------------------------------------------------------------------------------|
