@@ -222,3 +222,13 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 | Tongue_Left+Tongue_Down+ Tongue_LongStep2 + Tongue_LongStep1: <br/> ![](https://imgur.com/5v6GMjE.jpg) | This blendShape has no effect when it exist alone, it is used as a component of other blendShapes. |
 | Tongue_Left+Tongue_Up+ Tongue_LongStep2 + Tongue_LongStep1 + **_Tongue_UpLeft_Morph_** : <br/> ![](https://imgur.com/JVmP7o5.jpg) | When both the Left and Down **(Tongue_Left+ Tongue_Down+ Tongue_LongStep2 + Tongue_LongStep1)**<br/> BlendShape appear at the same time, the tongue will be deformed, add this blendShape to fix it. |
 
+# Creating Shape Keys Tutorial
+
+## Using Blender to sculpt shape keys
+1. First off I have is vertex groups saved for the lips faces. 
+2. Make sure masks are clears on the sculpt window, 
+3. Go to edit mode and hide the the lips "tab" and "H"
+4. Go back to sculpt mode and do fill mask
+5. Go to edit mode "tab" and "alt + H" to bring back the hidden faces
+6. Then sculpt with weight of 1 with the shape key
+![](https://i.gyazo.com/124de7eb2fc5b0a06547d19b8785cbe3.gif)
