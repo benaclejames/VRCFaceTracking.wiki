@@ -1,6 +1,6 @@
 # Intro
 
-VRCFacetracking is be used with SRaniple v2 blendShapes for eye and face. Following the shape key naming as follows by Vive SRaniple documentation. 
+VRCFacetracking is be used with SRaniple v2 blendShapes for the eyes and the face. Following the shape key naming as follows by Vive SRaniple documentation. 
 
 This guide is developed from [Vive SRaniple SDK documentation](https://developer-express.vive.com/resources/vive-sense/eye-and-facial-tracking-sdk/download/latest/)
 
@@ -60,7 +60,7 @@ Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations 
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/vc3VcvI.jpg)  |This blendShape will open avatar’s right eye wide, it should be done when Eye_Blink_Right = 0.|
 
-# SRaniple v2 Lip Shapes
+# SRaniple Lip Shapes
 
 Through SRanipal’s lip-tracking features, an avatar’s blendShape values can be animated with the player’s lip movement. A compatible avatar for SRanipal  38 blendshapes (37 + 1 no detect). Demonstrated in this section.
 
