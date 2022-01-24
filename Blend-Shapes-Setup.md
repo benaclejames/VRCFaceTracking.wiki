@@ -1,8 +1,6 @@
 # Intro
 
-VRCFacetracking is be used with SRaniple v2 blendShapes for the eyes and the face. Following the shape key naming as follows by Vive SRaniple documentation. 
-
-This guide is developed from [Vive SRaniple SDK documentation](https://developer-express.vive.com/resources/vive-sense/eye-and-facial-tracking-sdk/download/latest/)
+Blend shapes, also know as shape keys, are used to morph mesh object to different shapes. VRCFacetracking provides the parameters to drive the animators to control these blend shapes to provide face tracking control to an avatar. VRCFacetracking follows [Vive SRaniple documentation](https://developer-express.vive.com/resources/vive-sense/eye-and-facial-tracking-sdk/download/latest/) for the parameter controls. Naming of the shape keys is not required to make the mod work. The mod only controls parameters to be used in the animators of an avatar. A fully SRanipal compatible avatar has 53 blend shapes so reassigning blend shapes in animations would be time consuming, therefore it is recommended to follow the SRaniple standard of naming (Case and Underscore sensitive) as it will allow better compatibility. The following `SRaniple Eye Shapes` and `SRaniple Face Shapes` sections will cover all the descriptions of the shapes. 
 
 # SRaniple Eye Shapes
 
