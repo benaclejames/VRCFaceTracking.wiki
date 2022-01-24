@@ -64,6 +64,14 @@ Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations 
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/vc3VcvI.jpg)  |This blendShape will open avatar’s left eye wide, it should be done when Eye_Blink_Left = 0.|
 
+| Eyes_Dilation                         |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|                                      |This blendShape will change pupil to larger state|
+
+| Eyes_Constrict                        |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|                                      |This blendShape will change pupil to smaller state|
+
 # SRaniple Lip Shapes
 
 Through SRanipal’s lip-tracking features, an avatar’s blendShape values can be animated with the player’s lip movement. A compatible avatar for SRanipal  38 blendshapes (37 + 1 no detect). Demonstrated in this section.
@@ -74,7 +82,7 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/mt3fwA4.jpg)  |This blendShape moves the jaw further rightward with a higher value.|
 
-| Jaw_Right                            |                           Description                              |
+| Jaw_Left                            |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/Y34BUVn.jpg)  |This blendShape moves the jaw further leftward with a higher value. |
 
