@@ -6,7 +6,7 @@ This guide is developed from [Vive SRaniple SDK documentation](https://developer
 
 # SRaniple Eye Shapes
 
-Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations should be weighted on a bone transforms to be animated. SRanipal eye tracking can control 14 blendShapes as follows:
+Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations should be weighted on a bone transforms to be animated. SRanipal eye tracking can control 16 blendShapes as follows:
 
 | Eye_Left_squeeze                          |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
