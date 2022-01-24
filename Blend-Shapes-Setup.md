@@ -58,7 +58,11 @@ Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations 
 
 | Eye_Left_Wide                         |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
-|  ![](https://imgur.com/vc3VcvI.jpg)  |This blendShape will open avatar’s right eye wide, it should be done when Eye_Blink_Right = 0.|
+|  ![](https://imgur.com/oKCU9HT.jpg)  |This blendShape will open avatar’s right eye wide, it should be done when Eye_Blink_Right = 0.|
+
+| Eye_Right_Wide                         |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|  ![](https://imgur.com/vc3VcvI.jpg)  |This blendShape will open avatar’s left eye wide, it should be done when Eye_Blink_Left = 0.|
 
 # SRaniple Lip Shapes
 
