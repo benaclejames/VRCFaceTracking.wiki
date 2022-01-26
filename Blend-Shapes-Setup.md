@@ -240,13 +240,23 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 | Tongue_Left+Tongue_Down+ Tongue_LongStep2 + Tongue_LongStep1: <br/> ![](https://imgur.com/5v6GMjE.jpg) | This blendShape has no effect when it exist alone, it is used as a component of other blendShapes. |
 | Tongue_Left+Tongue_Up+ Tongue_LongStep2 + Tongue_LongStep1 + **_Tongue_UpLeft_Morph_** : <br/> ![](https://imgur.com/JVmP7o5.jpg) | When both the Left and Down **(Tongue_Left+ Tongue_Down+ Tongue_LongStep2 + Tongue_LongStep1)**<br/> BlendShape appear at the same time, the tongue will be deformed, add this blendShape to fix it. |
 
-# Creating Shape Keys Tutorial
+# Creating Shape Keys
 
-## Using Blender to sculpt shape keys
-1. First off I have is vertex groups saved for the lips faces. 
-2. Make sure masks are clears on the sculpt window, 
-3. Go to edit mode and hide the the lips "tab" and "H"
-4. Go back to sculpt mode and do fill mask
-5. Go to edit mode "tab" and "alt + H" to bring back the hidden faces
-6. Then sculpt with weight of 1 with the shape key
-![](https://i.gyazo.com/124de7eb2fc5b0a06547d19b8785cbe3.gif)
+So creating shape keys more artistic part of face tracking setup. To make the shapes you will need to sculpt or rig the face to build the face shapes. If your lucky maybe there is existing shapes on the avatar that could be used for face tracking! i.e Smile, Sad, Blink, and ect
+
+Reminder always save second file when making shape key edits on avatar it can be difficult to undo mistakes.
+
+## Shape Key Tools
+
+* The [VRCFacetracking Blender Plugin](https://github.com/Adjerry91/VRCFaceTracking-blender-plugin) is great tool to help create SRanipal Shapekeys. If there is existing shape keys on the model just match them up to the corresponding SRaniple keys. If shapes do not exist you can create blank shape keys by just selecting the Basis of the mesh. 
+
+* Want to mix is separate shape keys in Blender? Select the mesh you want to modify. Select the shape key you want to modify. Use the `Blend From Shape` under the Vertex dropdown box. Select the shape key to blend to. If you want to overwrite, dis-select Add, to mix have add checked and adjust the blend amount. To subtract shapes just set the blend negative.
+
+## Sculpting Shape Keys
+  1. First off I have is vertex groups saved for the lips faces. 
+  2. Make sure masks are clears on the sculpt window, 
+  3. Go to edit mode and hide the the lips "tab" and "H"
+  4. Go back to sculpt mode and do fill mask
+  5. Go to edit mode "tab" and "alt + H" to bring back the hidden faces
+  6. Then sculpt with weight of 1 with the shape key
+  ![](https://i.gyazo.com/124de7eb2fc5b0a06547d19b8785cbe3.gif)
