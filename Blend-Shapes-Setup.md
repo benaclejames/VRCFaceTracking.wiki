@@ -250,7 +250,7 @@ Reminder always save second file when making shape key edits on avatar it can be
 
 * The [VRCFacetracking Blender Plugin](https://github.com/Adjerry91/VRCFaceTracking-blender-plugin) is great tool to help create SRanipal Shapekeys. If there is existing shape keys on the model just match them up to the corresponding SRaniple keys. If shapes do not exist you can create blank shape keys by just selecting the Basis of the mesh. 
 
-* Want to mix is separate shape keys in Blender? Select the mesh you want to modify. Select the shape key you want to modify. Use the `Blend From Shape` under the Vertex dropdown box. Select the shape key to blend to. If you want to overwrite, dis-select Add, to mix have add checked and adjust the blend amount. To subtract shapes just set the blend negative.
+* Want to mix/overwrite shape keys in Blender? Select the mesh you want to modify (needs to be selected orange). Select the shape key you want to modify. Use the `Blend From Shape` under the Vertex dropdown box. Select the shape key to blend to. If you want to overwrite dis-select Add, to mix have add checked and adjust the blend amount. To subtract shapes just set the blend negative.
 
 ## Sculpting Shape Keys
   1. First off I have is vertex groups saved for the lips faces. 
