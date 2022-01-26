@@ -52,7 +52,7 @@ Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations 
 
 | Eye_Right_Down                         |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
-|  ![](https://imgur.com/oKCU9HT.jpg)  |This blendShape will open avatar’s left eye wide, it should be done when Eye_Blink_Left = 0.|
+|  ![](https://imgur.com/oKCU9HT.jpg) | This blendShape influences the muscles around the right eye, moving these muscles further downward with a higher value. |
 
 | Eye_Left_Wide                         |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
