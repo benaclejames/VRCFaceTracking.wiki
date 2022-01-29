@@ -29,7 +29,7 @@
 
 <sup>1</sup> Recommended to use EyesY over separated.
 
-<sup>2</sup> Cannot use the standard binary parameters.
+<sup>2</sup> Cannot use the standard scalable binaries parameters.
 
 ## Lip
 
@@ -124,7 +124,7 @@
 
 # Bools
 
-## Eparams
+## Scalable Binaries
 For space saving on avatar parameters you can use use binary system. There will need more advanced logic in the animator to make this work. A good tool to setup the binarys is the [BinaryParamTool by regzoo2](https://github.com/regzo2/BinaryParameterTool). In the binary system you can determine the resolution you would like for each of the parameters i.e. 2, 4, 8, 16, and up. You can use any of the previous floats as long as they follow the naming convention as follows:
 
 |Parameter Name (**Case Sensitive**)|Description|
@@ -138,7 +138,7 @@ For space saving on avatar parameters you can use use binary system. There will 
 |`~~~x` |(Float Parameter) 2<sup>x</sup>|
 |`~~~Negative`|(Negative bit) |
 
-## Custom Binary 
+## Custom Binaries 
 
 The follow have different thresholds as the float variant of the parameter that are not covered by the universal binary system. Widen and Squeeze states will indicate what binaries are being provided on the expanded variables. 
 
