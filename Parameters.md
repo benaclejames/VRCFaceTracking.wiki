@@ -1,4 +1,4 @@
-# Float Parameters
+# Floats
 
 ## Eye 
 
@@ -122,7 +122,7 @@
 |`SmileLeftOverlay`|MouthLowerOverlay to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
 |`SmileLeftPout`|MouthPout to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
 
-# Binary Parameters
+# Bools
 
 ## Eparams
 For space saving on avatar parameters you can use use binary system. There will need more advanced logic in the animator to make this work. A good tool to setup the binarys is the [BinaryParamTool by regzoo2](https://github.com/regzo2/BinaryParameterTool). In the binary system you can determine the resolution you would like for each of the parameters i.e. 2, 4, 8, 16, and up. You can use any of the previous floats as long as they follow the naming convention as follows:
