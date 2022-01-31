@@ -1,5 +1,7 @@
 # Floats
 
+For this mod to work, you'll need to be using an avatar with the correct parameters. The system is designed to control your avatar's eyes and lips via simple blend states but what the parameters control is completely up to you. The mod searches for the following float parameters to modify:
+
 ## Eye 
 
 |Parameter Name (**Case Sensitive**)|Description|Eye|
@@ -74,6 +76,8 @@
 |`TongueDownRightMorph`|Seems to deform lower right of tongue out of mouth |0.0 - 1.0|
 
 ## Combined Lip
+
+Additionally, the mod provides computed parameters that combine some of the parameters, to save space:
 
 |Parameter Name (**Case Sensitive**)|Description|Range|
 |--|--|--|
