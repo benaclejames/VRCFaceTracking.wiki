@@ -86,6 +86,7 @@ Additionally, the mod provides computed parameters that combine some of the para
 |`MouthLower`|MouthLowerLeft to MouthLowerRight, with 0 being neutral|-1.0 - 1.0|
 |`SmileSadRight`|MouthSadRight to MouthSmileRight, with 0 being neutral|-1.0 - 1.0|
 |`SmileSadLeft`|MouthSadLeft to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
+|`SmileSad`|MouthSad (Left/Right) to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`TongueY`|TongueDown to TongueUp, with 0 being neutral|-1.0 - 1.0|
 |`TongueX`|TongueLeft to TongueRight, with 0 being neutral|-1.0 - 1.0|
 |`PuffSuckRight`|CheekSuck to CheekPuffRight, with 0 being neutral|-1.0 - 1.0|
@@ -93,18 +94,25 @@ Additionally, the mod provides computed parameters that combine some of the para
 |`JawOpenApe`|MouthApeShape to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenPuffRight`|CheekPuffRight to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenPuffLeft`|CheekPuffLeft to JawOpen, with 0 being neutral|-1.0 - 1.0|
+|`JawOpenPuff`|CheekPuff (Left/Right) to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenSuck`|CheekSuck to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenForward`|JawForward to JawOpen, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpRightUpperInside`|MouthUpperInside to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpRightPuffRight`|CheekPuffRight to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpRightApe`|MouthApeShape to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpRightPout`|MouthPout to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpRightOverlay`|MouthLowerOverlay Shape to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftUpperInside`|MouthUpperInside to MouthUpperLeft, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftPuffLeft`|CheekPuffLeft to MouthUpperLeft, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftApe`|MouthApeShape to MouthUpperLeft, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftPout`|MouthPout to MouthUpperLeft, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftOverlay`|MouthLowerOverlay Shape to MouthUpperLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightUpperInside`|MouthUpperInside to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightPuffRight`|CheekPuffRight to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightApe`|MouthApeShape to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightPout`|MouthPout to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightOverlay`|MouthLowerOverlay Shape to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftUpperInside`|MouthUpperInside to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftPuffLeft`|CheekPuffLeft to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftApe`|MouthApeShape to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftPout`|MouthPout to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftOverlay`|MouthLowerOverlay Shape to MouthUpperUpLeft (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpUpperInside`|MouthUpperInside to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpPuffLeft`|CheekPuffLeft to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpPuffRight`|CheekPuffRight to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpApe`|MouthApeShape to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpPout`|MouthPout to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpOverlay`|MouthLowerOverlay Shape to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownRightLowerInside`|MouthLowerInside to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownRightPuffRight`|CheekPuffRight to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownRightApe`|MouthApeShape to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
@@ -115,6 +123,12 @@ Additionally, the mod provides computed parameters that combine some of the para
 |`MouthLowerDownLeftApe`|MouthApeShape to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownLeftPout`|MouthPout to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownLeftOverlay`|MouthLowerOverlay Shape to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownLowerInside`|MouthLowerInside to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownPuffLeft`|CheekPuffLeft to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownPuffRight`|CheekPuffRight to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownApe`|MouthApeShape to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownPout`|MouthPout to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownOverlay`|MouthLowerOverlay Shape to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`SmileRightUpperOverturn`|MouthUpperOverturn to MouthSmileRight, with 0 being neutral|-1.0 - 1.0|
 |`SmileRightLowerOverturn`|MouthLowerOverturn to MouthSmileRight, with 0 being neutral|-1.0 - 1.0|
 |`SmileRightApe`|MouthApeShape to MouthSmileRight, with 0 being neutral|-1.0 - 1.0|
@@ -125,6 +139,12 @@ Additionally, the mod provides computed parameters that combine some of the para
 |`SmileLeftApe`|MouthApeShape to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
 |`SmileLeftOverlay`|MouthLowerOverlay to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
 |`SmileLeftPout`|MouthPout to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
+|`SmileUpperOverturn`|MouthUpperOverturn to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`SmileLowerOverturn`|MouthLowerOverturn to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`SmileApe`|MouthApeShape to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`SmileOverlay`|MouthLowerOverlay to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`SmilePout`|MouthLowerPout to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`TongueSteps`|TongueLongStep1 to TongueLongStep2, with -1 being tongue fully in to 1 being fully out|-1.0 - 1.0|
 
 # Bools
 
