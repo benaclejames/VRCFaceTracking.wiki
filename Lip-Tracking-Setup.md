@@ -2,7 +2,7 @@
 > ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the incredible work on these docs!***
 
 ## Parameters
-Just like with eye tracking, you'll want to pick parameters from the list of available `parameters` and add them to your VRCExpressionParameters object, then add them to your FX Object in the Parameters tab. The list of parameters is here: [README.md](https://github.com/benaclejames/VRCFaceTracking/blob/master/README.md)
+Just like with eye tracking, you'll want to pick parameters from the list of available `parameters` and add them to your VRCExpressionParameters object, then add them to your FX Object in the Parameters tab. The list of parameters is here: [wiki/Parameters](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters)
 
 * Add the parameters you want to your VRCExpressionParameters object as described in that README.
 
