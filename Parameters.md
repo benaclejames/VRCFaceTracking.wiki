@@ -16,7 +16,7 @@ The following section contains every controllable parameter provided by VRCFaceT
 |`RightEyeLid`|Eyelid Open|Right|
 |`CombinedEyeLid`|Eyelid Open|Combined|
 |`EyesWiden`|Eye Widen|Combined|
-|`EyesDilation`|Pupil Dilation|Combined|
+|`EyesDilation`|Pupil Dilation (0 is Constricted, 1 is Dilated)|Combined|
 |`EyesSqueeze`|Eyelid Squeeze|Combined|
 |<sup>3</sup>`LeftEyeX`|Gaze Direction X|Left|
 |<sup>1, 3</sup>`LeftEyeY`|Gaze Direction Y|Left|
