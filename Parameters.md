@@ -1,5 +1,8 @@
 **IMPORTANT**
-for the current OSC-compliant EXE build of VRCFaceTracking, only Float parameters are currently the only parameters that are controlled on an avatar. Binary and Bool parameters are planned to be re-implemented for the full EXE release (and subsequently all VRCFT-compliant avatars will be compatible).
+
+For the current OSC-compliant EXE build of VRCFaceTracking, Float parameters are currently the only parameters that are controlled on an avatar. Binary and Bool parameters are planned to be re-implemented for the full EXE release (and subsequently all VRCFT-compliant avatars will be compatible). Keep that in mind when using the alpha EXE build
+
+--
 
 VRCFaceTracking controls Expression Parameters on an Avatar to drive facial expressions. All facial tracking expression parameters come in the following forms: *Float*, *Binary*, and *Bool*, with some exceptions for certain parameters. 
 
