@@ -84,4 +84,4 @@ Using the above two examples you should be able to set up the other parameters, 
 
 Doing so may cancel out the intended animation. For example, say you have a `Smile` layer being driven by the `MouthUpperUpLeft` parameter, and you have two animation files that make your character's cheeks rise and eyebrowse raise during the smile. You then want to do the same for the `Sad` layer, and also animate the eyebrows and mouth: in this case you've created a conflict, and smiling will attempt to raise the eyebrows while the neutral animation of `Sad` is trying to lower them back down to normal.
 
-For mutually exclusive animations like this you may be able to create a Blend Tree more like `Tongue`, with a Blend Type of 2D Simple Directional or Freeform, so that the neutral states are common for both dimensions.
+For mutually exclusive animations like this you may be able to create a Blend Tree more like `Tongue`, with a Blend Type of 2D Simple Directional or Freeform, so that the neutral states are common for both dimensions
