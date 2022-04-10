@@ -1,99 +1,108 @@
 # Eye Tracking Setup
-> ***Credits to [InconsolableCellist](https://github.com/InconsolableCellist) for the work on these docs!***
+
+Eye tracking setup guide will go over basic setup.
+
+> **NOTE:** This setup is designed with write defaults <ins>**ON**</ins>
+
+## Animator Layers
+
+Create two animators `Additive` and `FX`. In the Layers tab in your animator, add the following layers: 
+
+### Additive Animator
+
+Eye movement control will be done on the additive layer and control the armature. Make sure the armature eyes are set for eyes in rig.
+
+* LeftEye `weight 1`
+
+* RightEye `weight 0.5`
+
+### FX Animator 
+
+The FX animator controller will be used to control the blend shapes for blink and widen.
+
+* LeftEyeLidExpanded `weight 1`
+
+* RightEyeLidExpanded `weight 1`
+
+Make sure to set the layers' weights
 
 ## Parameters
 
-Add the parameters to your VRCExpressionParameters object as described in [README.md](https://github.com/benaclejames/VRCFaceTracking/blob/master/README.md)
+Add the parameters to your VRCExpressionParameters object as described in [Wiki Parameters](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters)
 
-In your FX Object, add those same parameters to the `Parameters` tab
+![](https://imgur.com/ZdhLnAz.jpg)
 
-## Layers
+In your animator controller, add float parameters to the `Parameters` tab.
 
-In the Layers tab in your FX Object, add animation layers corresponding to all the eye controls you want to add. For example, add the following layers: 
+Additive: `LeftEyeX`, `RightEyeX`, `EyesY`
 
-* Left Eye Movement
+FX: `LeftEyeLidExpanded`, `RightEyeLidExpanded`
 
-* Right Eye Movement
+## Blinking and Eye Widen
 
-* Left Eye Blink
+Follow the following steps for blinking on both eyes and eye widen. If adding to existing FX animators any other animations with same blend shapes will overwrite eye tracking blend shapes i.e. hand face control emotes. So extra transition state controls will be needed, this will not be covered in this guide.
 
-* Right Eye Blink
+1. These animations should control the blendshape(s) to fully blink and widen your avatar's eyes. Create new animations: 
+* `Eye_Left_Blink` 
+* `Eye_Right_Blink`
+* `Eye_Left_Widen` 
+* `Eye_Right_Widen`
 
-* Pupil Dilation
+> **TIP:** If eye widen is combined on the blend shapes put it only on one of the widen animations. You can also use eye brows up for eye widen.
 
-* Eyes Widen
+2. Create a blank animation to allow the write default to reset the animations. `_Do_Nothing`
 
-You can also control both eyes together, which this guide will do for blinking.
+3. Create a new Blend Tree in the `LeftEyeLidExpanded` layer (right click in the animator window) 
 
-Set the layers' weight to `1`
+4. Double click the blend tree to open it and make it a `1D` Blend Type. Set the Parameter to `LeftEyeLidExpanded` 
 
-## Blinking
+5. <ins>Disable</ins> `Automated Thresholds` and add three motions: `Eye_Left_Blink` at `0.1`, `_Do_Nothing` at `0.8` (fully open eye lid state), and `Eye_Left_Widen` at `1`
 
-This guide will setup blinking on both eyes by controlling it with just the left one. You can instead repeat the below commands for just left/right eyes to do independent blinking, or use it as the basis of dynamically linking/unlinking the eyes using a gesture or control.
+![](https://imgur.com/h1xI0kP.jpg)
 
-1. Create two new animations: `anim_blink` and `anim_unblink`. These animations should control the blendshape(s) or the bones to fully blink/unblink your avatar's eyes
+Repeat steps 3 through 5 for the `RightEyeLidExpanded`
 
-2. Create a new Blend Tree as the default state in the blinking layer. It should be the only state and Entry should automatically transition to it 
+> **TIP:** You can keep the threshold values at `0.1`, `0.8`, and `1`, or you can experiment to find out what works best for your eyes. These values control at what point the animations begin to blend into one another. You can view the current values returned by the eye-tracking API by opening the Debug menu in VRChat and viewing the parameters live.
 
-3. Double click the blend tree to open it and make it a "1D" Blend Type. Set the Parameter to "LeftEyeLid" 
-
-4. Add two motions: `anim_blink` and `anim_unblink`. The former should have a threshold closer to 0 and the latter to 1
-
-5. You can keep the threshold values at `0` and `1`, or you can experiment to find out what works best for your eyes. These values control at what point the animations begin to blend into one another, and you'll likely want some deadzone so your eyes aren't fluttering. I set it mine to `0.4` and `0.9`.
-> **TIP** You can view the current values returned by the eye-tracking API by opening the Debug menu in VRChat and viewing the parameters live.
 ## Eye Movement
-1. Create animation files for each eye or for both eyes. I created:
-* `anim_left_eye_left`
-* `anim_left_eye_right`
-* `anim_left_eye_up`
-* `anim_left_eye_down`
-* `anim_left_eye_default`
+
+On the additive animator do the following for eye movement control
+
+1. Create animation files for each eye or for both eyes. 
+* `Eye_Left_Left`  - Animator.Left Eye In-Out = 5.85
+* `Eye_Left_Right` - Animator.Left Eye In-Out = -5.85
+* `Eye_Left_Up`	 - Animator.Left Eye Down-Up = 8
+* `Eye_Left_Down`  - Animator.Left Eye Down-Up = -10
 
 and
 
-* `anim_right_eye_left`
-* `anim_right_eye_right`
-* `anim_right_eye_up`
-* `anim_right_eye_down`
-* `anim_right_eye_default`
+* `Eye_Right_Left`  - Animator.Right Eye In-Out = -5.85
+* `Eye_Right_Right` - Animator.Right Eye In-Out = 5.85
+* `Eye_Right_Up`    - Animator.Right Eye Down-Up = 8
+* `Eye_Right_Down`  - Animator.Right Eye Down-Up = -10
 
-`anim_[left|right]_eye_default` should have the eye in the neutral position
+> **TIP** The eye tracking settings can be reduced if the eye movement is too sensitive.
 
-2. Create a new Blend Tree as the default state in the eye motion layer. Double click it to open it and make it a "2D Freeform Directional" blend tree. Set the parameters to LeftEyeX and LeftEyeY (or RightEyeX/Y)
+2. Create a new Blend Tree as the default state in the eye motion layer. Double click it to open it and make it a "2D Simple Directional" blend tree. Set the parameters to LeftEyeX and EyesY and RightEyeX and EyesY
 
 3. Add the five animations with the following magnitudes: 
 
 |Motion|Pos X|Pos Y|
 |---|---|---|
-|anim_left_eye_left|-1|0|
-|anim_left_eye_right|1|0|
-|anim_left_eye_up|0|1|
-|anim_left_eye_down|0|-1|
-|anim_left_eye_default|0|0|
+|`Eye_Left_Left`|-1|0|
+|`Eye_Left_Right`|1|0|
+|`Eye_Left_Up`|0|1|
+|`Eye_Left_Down`|0|-1|
+|`_Do_Nothing`|0|0|
 
-The idea being to map the correct animations to the correct positions in the map (left, up, right, down, center). Unity will then blend the animations together via 2D integration to produce the properly deformed eye.
+![](https://imgur.com/knzJxjg.jpg)
 
-I also recommend playing with these values as mentioned above with blinking. I use the following values:
+Repeat steps 2 and 3 for movement steps for the `right eye`
 
-|Motion|Pos X|Pos Y|
-|---|---|---|
-|anim_left_eye_left|-0.7|0|
-|anim_left_eye_right|0.7|0|
-|anim_left_eye_up|0|0.7|
-|anim_left_eye_down|0|-0.7|
-|anim_left_eye_default|0|0|
+## Avatar Discriptor
 
-Repeat the same thing for the right eye, or haver the `anim` clips control both eyes at the same time.
+1. <ins>Disable</ins> `Eye Look` 
+2. Place the completed FX and Additive animators in the playable layers. 
+3. Place the VRCExpressionParameters
 
-## Other Eye Controls
-
-Pupil dilation, eyes widening, etc., are all setup similar to the above: they either use a "1D" Blend Tree or a "2D Freeform Directional" Blend Tree. In each case you'll need to first create animation clips that manipulate bones or blendshapes to produce the desired effect, then map them to parmeters in an animation layer in your FX object using a Blend Tree state.
-
-I found good pupil dilation values to be:
-
-|Motion|Threshold
-|---|---|
-|anim_eyes_pupil_constrict|0.38
-|anim_eyes_pupil_dilate|0.58
-
-But you may want to use VRChat's Debug window to view your own values.
+![](https://imgur.com/nNbfFAf.jpg)
