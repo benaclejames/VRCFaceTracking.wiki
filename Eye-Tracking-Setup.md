@@ -1,5 +1,3 @@
-# Eye Tracking Setup
-
 Eye tracking setup guide will go over basic setup.
 
 > **NOTE:** This setup is designed with write defaults <ins>**ON**</ins>
