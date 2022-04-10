@@ -12,17 +12,17 @@ Create two animators `Additive` and `FX`. In the Layers tab in your animator, ad
 
 Eye movement control will be done on the additive layer and control the armature. Make sure the armature eyes are set for eyes in rig.
 
-* LeftEye `weight 1`
+* Left Eye `weight 1`
 
-* RightEye `weight 0.5`
+* Right Eye `weight 0.5`
 
 ### FX Animator 
 
 The FX animator controller will be used to control the blend shapes for blink and widen.
 
-* LeftEyeLidExpanded `weight 1`
+* Left Eye Lid Expanded `weight 1`
 
-* RightEyeLidExpanded `weight 1`
+* Right Eye Lid Expanded `weight 1`
 
 Make sure to set the layers' weights
 
@@ -83,7 +83,7 @@ and
 
 > **TIP** The eye tracking settings can be reduced if the eye movement is too sensitive.
 
-2. Create a new Blend Tree as the default state in the eye motion layer. Double click it to open it and make it a "2D Simple Directional" blend tree. Set the parameters to LeftEyeX and EyesY and RightEyeX and EyesY
+2. Create a new Blend Tree as the default state in the eye motion layer. Double click it to open it and make it a `2D Simple Directional` blend tree. Set the parameters to `LeftEyeX` and `EyesY` and `RightEyeX` and `EyesY`
 
 3. Add the five animations with the following magnitudes: 
 
@@ -97,7 +97,7 @@ and
 
 ![](https://imgur.com/knzJxjg.jpg)
 
-Repeat steps 2 and 3 for movement steps for the `right eye`
+Repeat steps 2 and 3 for movement steps for the `Right Eye`
 
 ## Avatar Discriptor
 
