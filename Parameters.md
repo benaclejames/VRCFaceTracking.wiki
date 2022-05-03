@@ -117,7 +117,6 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`JawOpenPuff`|CheekPuff (Left/Right) to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenPuffRight`|CheekPuffRight to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenPuffLeft`|CheekPuffLeft to JawOpen, with 0 being neutral|-1.0 - 1.0|
-|`JawOpenPuff`|CheekPuff (Left/Right) to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenSuck`|CheekSuck to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenForward`|JawForward to JawOpen, with 0 being neutral|-1.0 - 1.0|
 
