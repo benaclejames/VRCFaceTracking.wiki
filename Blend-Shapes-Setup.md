@@ -86,6 +86,10 @@ Through SRanipal’s lip-tracking features, an avatar’s blendShape values can 
 
 Note: Blendshape name with prefix annotation “*” means that it is composed of multiple blendshapes.
 
+| Jaw_Open                             |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|  ![](https://imgur.com/ylhzpyJ.jpg)  |This blendShape opens the mouth further with the higher value.      |
+
 | Jaw_Right                            |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/mt3fwA4.jpg)  |This blendShape moves the jaw further rightward with a higher value.|
@@ -97,10 +101,6 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 | Jaw_Forward                         |                           Description                              |
 |:------------------------------------|--------------------------------------------------------------------|
 | ![](https://imgur.com/29L9iKT.jpg)  |This blendShape moves the jaw further forward with a higher value.   |
-
-| Jaw_Open                             |                           Description                              |
-|:-------------------------------------|--------------------------------------------------------------------|
-|  ![](https://imgur.com/ylhzpyJ.jpg)  |This blendShape opens the mouth further with the higher value.      |
 
 | Mouth_Ape_Shape                      |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
@@ -121,22 +121,6 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 | Mouth_Lower_Left                   |                           Description                                    |
 |:-----------------------------------|--------------------------------------------------------------------------|
 | ![](https://imgur.com/xpIyFe6.jpg) |This blendShape moves the lower lip further leftward with a higher value. |
-
-| *Mouth_Upper_Overturn                |                           Description                                    |
-|:------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/h9qQfoc.jpg)  |This blendShape pout your upper lip. <br/> Must be used with UpperRight_Up and UpperLeft_Up to complete Upper O mouth. <br/> ![](https://imgur.com/AKGSSxZ.jpg)  |
-
-| *Mouth_Lower_Overturn                |                           Description                                    |
-|:------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/MktUfc7.jpg)  |This blendShape pout your lower lip. <br/> Must be used with LowerRight_Down and UpperLeft_Up to complete Lower O mouth. <br/> ![](https://imgur.com/Fmm17Gm.jpg)  |
-
-| Mouth_Pout                           |                           Description                                    |
-|:-------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/1QqM0Xu.jpg)   |This blendShape allows the lips to pout more with a higher value.         |
-
-| *Mouth_O_Shape                       |                           Description                                    |
-|:-------------------------------------|--------------------------------------------------------------------------|
-| ![](https://imgur.com/k8PPatI.jpg)   |This is not blendShape but a combination. The entire O-shaped mouth is formed by the combination of 6 blendshapes:<br/> **Mouth_Upper_Overturn, Mouth_Lower_Overturn, Mouth_UpperLeft_Up, Mouth_UpperRight_Up, Mouth_LowerLeft_Down, & Mouth_LowerRight_Down**<br/>|
 
 | Mouth_Smile_Right                   |                           Description                                          |
 |:------------------------------------|--------------------------------------------------------------------------------|
@@ -166,6 +150,14 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 |:------------------------------------|--------------------------------------------------------------------------------|
 | ![](https://imgur.com/Opc0v4l.jpg)  |This blendShape sucks in the cheeks on both sides further with a higher value.  |
 
+| Mouth_Pout                           |                           Description                                    |
+|:-------------------------------------|--------------------------------------------------------------------------|
+| ![](https://imgur.com/1QqM0Xu.jpg)   |This blendShape allows the lips to pout more with a higher value.         |
+
+| Mouth_Upper_Inside                   |                           Description                                            |
+|:-------------------------------------|----------------------------------------------------------------------------------|
+|  ![](https://imgur.com/2Ie6Lnr.jpg)  |This blendShape rolls in the upper lip further with a higher value.               |
+
 | Mouth_Upper_UpRight                 |                           Description                                            |
 |:------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/D2dpV2P.jpg)  |This blendShape raises the right upper lip further with a higher value.           |
@@ -182,10 +174,6 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 |:------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/QjxdQBw.jpg)  |This blendShape lowers the left lower lip further with a higher value.            |
 
-| Mouth_Upper_Inside                   |                           Description                                            |
-|:-------------------------------------|----------------------------------------------------------------------------------|
-|  ![](https://imgur.com/2Ie6Lnr.jpg)  |This blendShape rolls in the upper lip further with a higher value.               |
-
 | Mouth_Lower_Inside                   |                           Description                                            |
 |:-------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/EpxRfuD.jpg)   |This blendShape rolls in the lower lip further with a higher value.               |
@@ -193,6 +181,18 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 | Mouth_Lower_Overlay                  |                                               Description                                                |
 |:-------------------------------------|----------------------------------------------------------------------------------------------------------|
 | ![](https://imgur.com/YJpQH9e.jpg)   |This blendShape stretches the lower lip further and lays it on the upper lip further with a higher value. |
+
+| *Mouth_O_Shape                       |                           Description                                    |
+|:-------------------------------------|--------------------------------------------------------------------------|
+| ![](https://imgur.com/k8PPatI.jpg)   |This is not blendShape but a combination. The entire O-shaped mouth is formed by the combination of 6 blendshapes:<br/> **Mouth_Upper_Overturn, Mouth_Lower_Overturn, Mouth_UpperLeft_Up, Mouth_UpperRight_Up, Mouth_LowerLeft_Down, & Mouth_LowerRight_Down**<br/>|
+
+| *Mouth_Upper_Overturn                |                           Description                                    |
+|:------------------------------------|--------------------------------------------------------------------------|
+| ![](https://imgur.com/h9qQfoc.jpg)  |This blendShape pout your upper lip. <br/> Must be used with UpperRight_Up and UpperLeft_Up to complete Upper O mouth. <br/> ![](https://imgur.com/AKGSSxZ.jpg)  |
+
+| *Mouth_Lower_Overturn                |                           Description                                    |
+|:------------------------------------|--------------------------------------------------------------------------|
+| ![](https://imgur.com/MktUfc7.jpg)  |This blendShape pout your lower lip. <br/> Must be used with LowerRight_Down and UpperLeft_Up to complete Lower O mouth. <br/> ![](https://imgur.com/Fmm17Gm.jpg)  |
 
 | Tongue_LongStep1                     |                           Description                                            |
 |:-------------------------------------|----------------------------------------------------------------------------------|
