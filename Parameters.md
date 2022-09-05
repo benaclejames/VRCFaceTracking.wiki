@@ -17,6 +17,7 @@ The following section contains every controllable parameter provided by VRCFaceT
 |`CombinedEyeLid`|Eyelid Open|Combined|
 |`EyesWiden`|Eye Widen|Combined|
 |`EyesDilation`|Pupil Dilation (0 is Constricted, 1 is Dilated)|Combined|
+|`EyesPupilDiameter`|Pupil Diameter (0 cm to 1cm)|Combined|
 |`EyesSqueeze`|Eyelid Squeeze|Combined|
 |<sup>3</sup>`LeftEyeX`|Gaze Direction X|Left|
 |<sup>1, 3</sup>`LeftEyeY`|Gaze Direction Y|Left|
@@ -86,6 +87,15 @@ _It is highly recommended to use the Combined Lip Parameters (seen below Lip Par
 |`TongueUpRightMorph`|Seems to deform upper right of tongue out of mouth|0.0 - 1.0|
 |`TongueDownLeftMorph`|Seems to deform lower left of tongue out of mouth |0.0 - 1.0|
 |`TongueDownRightMorph`|Seems to deform lower right of tongue out of mouth |0.0 - 1.0|
+
+## Tracking Status Bools
+
+The status of the tracking states of eye tracking and lip tracking from VRCFaceTracking.
+
+|Parameter Name (**Case Sensitive**)|Description|Type|
+|-------------------|---------------------------------------------|-----|
+|`EyeTrackingActive`| Eye Tracking is Active (SRanipal Green Eyes)|`Bool`|
+|`LipTrackingActive`| Lip Tracking is Active (SRanipal Green Mouth)|`Bool`|
 
 ## Combined Lip Parameters
 
