@@ -166,11 +166,11 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 |:------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/xhNuk3z.jpg)  |This blendShape lowers the left upper lip further with a higher value.            |
 
-| Mouth_Upper_DownRight               |                           Description                                            |
+| Mouth_Lower_DownRight               |                           Description                                            |
 |:------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/atL1I5K.jpg)  |This blendShape lowers the right lower lip further with a higher value.           |
 
-| Mouth_Upper_DownLeft                |                           Description                                            |
+| Mouth_Lower_DownLeft                |                           Description                                            |
 |:------------------------------------|----------------------------------------------------------------------------------|
 | ![](https://imgur.com/QjxdQBw.jpg)  |This blendShape lowers the left lower lip further with a higher value.            |
 
