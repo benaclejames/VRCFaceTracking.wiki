@@ -109,6 +109,8 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthUpper`|MouthUpperLeft to MouthUpperRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthLower`|MouthLowerLeft to MouthLowerRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthX`|MouthLeft (Upper/Lower) to MouthRight (Upper/Lower), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperInsideOverturn`|MouthUpperOverturn to MouthUpperInside, with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerInsideOverturn`|MouthLowerOverturn to MouthLowerInside, with 0 being neutral|-1.0 - 1.0|
 |`SmileSadRight`|MouthSadRight to MouthSmileRight, with 0 being neutral|-1.0 - 1.0|
 |`SmileSadLeft`|MouthSadLeft to MouthSmileLeft, with 0 being neutral|-1.0 - 1.0|
 |`SmileSad`|MouthSad (Left/Right) to MouthSmile (Left/Right), with 0 being neutral|-1.0 - 1.0|
@@ -129,6 +131,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`JawOpenPuffLeft`|CheekPuffLeft to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenSuck`|CheekSuck to JawOpen, with 0 being neutral|-1.0 - 1.0|
 |`JawOpenForward`|JawForward to JawOpen, with 0 being neutral|-1.0 - 1.0|
+|`JawOpenOverlay`|MouthLowerOverlay to JawOpen, with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Upper Up Right Combined Parameters
 
@@ -139,6 +142,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthUpperUpRightApe`|MouthApeShape to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpRightPout`|MouthPout to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpRightOverlay`|MouthLowerOverlay Shape to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpRightSuck`|CheekSuck Shape to MouthUpperUpRight, with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Upper Up Left Combined Parameters
 
@@ -148,7 +152,8 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthUpperUpLeftPuffLeft`|CheekPuffLeft to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpLeftApe`|MouthApeShape to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpLeftPout`|MouthPout to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
-|`MouthUpperUpLeftOverlay`|MouthLowerOverlay Shape to MouthUpperUpLeft (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftOverlay`|MouthLowerOverlay Shape to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpLeftSuck`|CheekSuck Shape to MouthUpperUpLeft, with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Upper Up Combined Parameters
 
@@ -162,6 +167,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthUpperUpApe`|MouthApeShape to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpPout`|MouthPout to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`MouthUpperUpOverlay`|MouthLowerOverlay Shape to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthUpperUpSuck`|CheekSuck Shape to MouthUpperUp (Left/Right), with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Lower Down Right Combined Parameters
 
@@ -172,6 +178,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthLowerDownRightApe`|MouthApeShape to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownRightPout`|MouthPout to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownRightOverlay`|MouthLowerOverlay Shape to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownRightSuck`|CheekSuck Shape to MouthLowerDownRight, with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Lower Down Left Combined Parameters
 
@@ -182,6 +189,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthLowerDownLeftApe`|MouthApeShape to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownLeftPout`|MouthPout to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownLeftOverlay`|MouthLowerOverlay Shape to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownLeftSuck`|CheekSuck Shape to MouthLowerDownLeft, with 0 being neutral|-1.0 - 1.0|
 
 ### Mouth Lower Down Combined Parameters
 
@@ -195,6 +203,7 @@ Additionally, VRCFaceTracking provides computed parameters that combine some of 
 |`MouthLowerDownApe`|MouthApeShape to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownPout`|MouthPout to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
 |`MouthLowerDownOverlay`|MouthLowerOverlay Shape to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
+|`MouthLowerDownSuck`|CheekSuck Shape to MouthLowerDown (Left/Right), with 0 being neutral|-1.0 - 1.0|
 
 ### Smile Right Combined Parameters
 
