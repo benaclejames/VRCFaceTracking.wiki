@@ -1,15 +1,14 @@
-## Table of Contents
-
-- [Home][home]
+## VRCFT Wiki
 
 ## Avatars
-
-- [Quick Start Setup][quickstart]
-
-### Parameters
-
-- [Eye Parameters][eyeparams]
-- [Lip Parameters][lipparams]
+* [Quick Start Setup][quickstart]
+* Parameters
+  * [Eye Parameters][eyeparams]
+  * [Lip Parameters][lipparams]
+    * [Combined Parameters](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters#combined-lip-parameters)
+  * [Parameter Types](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters#parameter-types)
+    * [Float](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters#float-parameters)
+    * [Binary](https://github.com/benaclejames/VRCFaceTracking/wiki/Parameters#binary-parameters)
 
 ## Software
 
